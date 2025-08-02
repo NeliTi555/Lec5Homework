@@ -10,24 +10,24 @@
     <div class="container">
         <form>
             <label class="block" for="fullname">Full Name</label>
-            <input placeholder="John Does" calass="input" id="fullName" type="text">
+            <input placeholder="John Does" class="input" id="fullName" type="text" required>
 
             <label class="block" for="Email">Email</label>
-            <input placeholder="test@gmail.com" calass="input" id="Email" type="email">
+            <input placeholder="test@gmail.com" class="input" id="Email" type="email" required>
 
             <label class="block" for="password">Password</label>
-            <input placeholder="*****" calass="input" id="password" type="password">
+            <input placeholder="*****" class="input" id="password" type="password" required>
 
             <label class="block" for="PhoneNumber"> Phone Number</label>
-            <input placeholder="+995-598-12-34-56" type="number" required pattern="/+995-5[0-9]{2}-[0-9]{3}-[0-9]{3}">
+            <input placeholder="+995-598-12-34-56" type="tel" required pattern="/+995-5[0-9]{2}-[0-9]{3}-[0-9]{3}">
 
             <label class="block" for="PortfolioWebsite">Portfolio Website</label>
-            <input placeholder="http://example.com" class="input" id="PortfolioWebsite" type="url">
+            <input placeholder="http://example.com" class="input" id="PortfolioWebsite" type="url" required>
 
 
             <label class="block" for="FavouriteDishes">Favourite Dishes</label>
             <div>
-                <input type="checkbox"  name="Sushi" id="Sushi">
+                <input type="checkbox"  name="Sushi" id="Sushi" required>
                 <label for="Sushi">Sushi</label>
 
                 <input type="checkbox" name="Khinkali" id="Khinkali">
@@ -40,38 +40,33 @@
                 <label for="Piza"> Piza </label>
             </div>
 
-
             <label class="block" for="Gender"> Gender</label>
             <div>
-                <input type="radio" id="male" name="Gender">
+                <input type="radio" id="male" name="Gender" required>
                 <label for="male">Male</label>
 
-                <input type="radio" id="Female" name="Gender">
+                <input type="radio" id="Female" name="Gender" required>
                 <label for="Female">Female</label>
 
-                <input type="radio" id="Other" name="Gender">
+                <input type="radio" id="Other" name="Gender" required>
                 <label for="Other">Other</label>
 
             </div>
 
 
             <label class="block" for="DateOfBirth"> Date Of Birth </label>
-            <input type="date">
+            <input type="date" id="DateOfBirth" required>
 
             <label class="block" for="ProfilePicture"> Profile Picture </label>
-            <input placeholder="choose a file" type="file">
+            <input placeholder="choose a file" type="file" required>
 
             <label class="block" for="Submit"></label>
-            <input type="image" src="assets/submit.png" alt="Submit" width="70">
-
+            <input type="image" src="assets/submit.png" alt="Submit" width="70" id="Submit">
 
 
 
         </form>
     </div>
 
-
-    </form>
-</form>
 </body>
 </html>
